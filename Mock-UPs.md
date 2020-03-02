@@ -1,14 +1,15 @@
 # Home Page
 
-![image](https://user-images.githubusercontent.com/58027436/75608464-a6e27d00-5b25-11ea-9b6a-997150de3146.png)
+![image](https://user-images.githubusercontent.com/58027436/75673140-3ca61580-5ca8-11ea-9eaf-af6a8b9ac7d7.png)
+
 
 # Host and Join Page
 
-![image](https://user-images.githubusercontent.com/58027436/75608488-d6918500-5b25-11ea-8805-06460620b3bb.png)
+![image](https://user-images.githubusercontent.com/58027436/75673169-53e50300-5ca8-11ea-8e26-dbbf39ae5482.png)
 
 # Waiting Page
 
-![image](https://user-images.githubusercontent.com/58027436/75608494-e0b38380-5b25-11ea-8ed1-1a01273b009f.png)
+![image](https://user-images.githubusercontent.com/58027436/75673194-68290000-5ca8-11ea-8f7d-b05767699a74.png
 
 # Game Page
 
