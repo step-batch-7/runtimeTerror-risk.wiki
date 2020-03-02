@@ -5,7 +5,7 @@
 
    [download node](https://nodejs.org/dist/v12.13.1/node-v12.13.1.pkg) and install 
 
-2. text editor 
+2. code editor 
 
       visual studio code (current version)
 
