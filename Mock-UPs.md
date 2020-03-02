@@ -9,7 +9,7 @@
 
 # Waiting Page
 
-![image](https://user-images.githubusercontent.com/58027436/75673194-68290000-5ca8-11ea-8f7d-b05767699a74.png
+![image](https://user-images.githubusercontent.com/58027436/75673254-8abb1900-5ca8-11ea-9076-8a1815298599.png)
 
 # Game Page
 
