@@ -1,4 +1,4 @@
-## required tools
+## Required tools
 1. nodejs
 
     If you have already installed node version 12.13.1, ignore it
@@ -29,7 +29,7 @@ To contribute for this project you need to do the following things.
    `npx eslint --init`
 
 
-## project skeleton
+## Project skeleton
 
    public directory for frontend code (user interface) 
 
