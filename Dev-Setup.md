@@ -28,6 +28,21 @@ To contribute for this project you need to do the following things.
 
    `npx eslint --init`
 
+4. Dependancies
+
+   eslint - developer dependancy for standardising code
+
+   mocha - developer dependancy for unit tests as a testing framework
+
+   nodemon - developer dependancy for running the server code.
+
+   express - dependancy for writing server
+
+   cookie-parser - dependancy for parsing the cookies
+
+   moment - dependancy for formatting the time 
+
+   redis - dependancy for storing permanent datas as a database 
 
 ## Project skeleton
 
