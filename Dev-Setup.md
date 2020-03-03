@@ -41,7 +41,9 @@ To contribute for this project you need to do the following things.
 
    #### to run hookup scripts go to your project directory then run these commands
 
-   `chmod +x scripts/gitHooks.sh; ./scripts/gitHooks.sh`
+   `chmod +x scripts/gitHooks.sh`
+
+   `./scripts/gitHooks.sh`
 
 
 
