@@ -34,6 +34,8 @@ To contribute for this project you need to do the following things.
 
    mocha - developer dependancy for unit tests as a testing framework
 
+   supertest - developer dependancy for server test
+
    nodemon - developer dependancy for running the server code.
 
    express - dependancy for writing server
@@ -43,6 +45,7 @@ To contribute for this project you need to do the following things.
    moment - dependancy for formatting the time 
 
    redis - dependancy for storing permanent datas as a database 
+
 
 ## Project skeleton
 
