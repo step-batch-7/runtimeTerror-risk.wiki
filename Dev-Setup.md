@@ -22,15 +22,9 @@ To contribute for this project you need to do the following things.
 
 `npm install`
 
-3. eslint rules
+3. Dependancies
 
-   eslint rules already in repository, to setup eslint run this command
-
-   `npx eslint --init`
-
-4. Dependancies
-
-   eslint - developer dependancy for standardising code
+   eslint - developer dependancy for standardising code. Rules are preset in `.eslintrc.json` and lint check can be done by running `npx eslint <filePath>`
 
    mocha - developer dependancy for unit tests as a testing framework
 
