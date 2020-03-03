@@ -37,9 +37,9 @@ To contribute for this project you need to do the following things.
 
    src directory for source file of node js
 
-   scripts directory for dev setup, there is pre-commit hookup shell command; **make sure you run this script at once, before start writing the code.**
+   scripts directory for dev setup, there is pre-commit hook shell command; **make sure you run this script at once, before start writing the code.**
 
-   #### to run hookup scripts go to your project directory then run these commands
+   #### to run hooks scripts go to your project directory then run these commands
 
    `chmod +x scripts/gitHooks.sh`
 
