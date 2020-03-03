@@ -22,3 +22,26 @@ To contribute for this project you need to do the following things.
 
 `npm install`
 
+3. eslint rules
+
+   eslint rules already in repository, to setup eslint run this command
+
+   `npx eslint --init`
+
+
+## project skeleton
+
+   public directory for frontend code (user interface) 
+
+   test directory for unit testing
+
+   src directory for source file of node js
+
+   scripts directory for dev setup, there is pre-commit hookup shell command; **make sure you run this script at once, before start writing the code.**
+
+   #### to run hookup scripts go to your project directory then run these commands
+
+   `chmod +x scripts/gitHooks.sh; ./scripts/gitHooks.sh`
+
+
+
