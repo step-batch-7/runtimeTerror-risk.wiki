@@ -32,26 +32,26 @@ To contribute for this project you need to do the following things.
 
    nodemon - developer dependancy for running the server code.
 
-   express - dependancy for writing server
+   express - server side dependancy
 
-   cookie-parser - dependancy for parsing the cookies
+   cookie-parser - parses cookies
 
-   moment - dependancy for formatting the time 
+   moment - time formatting 
 
-   redis - dependancy for storing permanent datas as a database 
+   redis - dependancy for persisting data
 
 
 ## Project skeleton
 
-   public directory for frontend code (user interface) 
+   public directory for files those are directly available to the user 
 
-   test directory for unit testing
+   test directory for test related code
 
-   src directory for source file of node js
+   src directory for source files those are responsible for back-end.
 
-   scripts directory for dev setup, there is pre-commit hook shell command; **make sure you run this script at once, before start writing the code.**
+   scripts directory for dev setup, there are git hook; **make sure you run this script when you have cloned the repository.**
 
-   #### to run hooks scripts go to your project directory then run these commands
+   #### to run hook scripts go to your project directory then run these commands
 
    `chmod +x scripts/gitHooks.sh`
 
