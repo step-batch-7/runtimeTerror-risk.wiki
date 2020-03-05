@@ -1,3 +1,2 @@
-![GameFlow-Stage1](https://user-images.githubusercontent.com/58027206/75953696-ecad9580-5ed7-11ea-81f1-71803744fd57.png)
-
-![GameFlow-Stage-2](https://user-images.githubusercontent.com/58027206/75953510-845eb400-5ed7-11ea-9d12-38e5aa1e9606.png)
+![gameFlow-Stage-1](https://user-images.githubusercontent.com/58027206/75954854-a1e14d00-5eda-11ea-8677-1298a6593f21.png)
+![gameFlow-Stage-2](https://user-images.githubusercontent.com/58027206/75954868-aad21e80-5eda-11ea-9897-cbb194da4144.png)
